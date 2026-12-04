@@ -1,0 +1,1912 @@
+{
+  "schema_version": "1.0.0",
+  "generated_date": "2026-12-04",
+  "database_name": "Rice CAS Tier-1 Developmental & Reproductive Omics Atlas",
+  "cas_partition_standard": "中国科学院文献情报中心期刊分区表 (2025年升级版 大类分区)",
+  "total_records": 64,
+  "cas_tier1_records": 56,
+  "supplementary_memo_records": 8,
+  "records": [
+    {
+      "id": "RICE-CAS1-01",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M1_PanOrgan",
+      "module_name": "模块一：跨器官/全生育期单细胞与空间多组学旗舰图谱",
+      "authors": "Jing Y, Chen Q, Chen Y, Yan W, Gui Y, ..., Xu X, Chen F",
+      "year": 2026,
+      "title": "A spatiotemporal lifecycle atlas decodes spatial coordination in rice",
+      "journal": "Cell",
+      "doi": "10.1016/j.cell.2026.09.023",
+      "pmid": "42838048",
+      "organ_tags": [
+        "lifecycle",
+        "pan-organ",
+        "root",
+        "stem",
+        "leaf",
+        "tiller",
+        "panicle",
+        "floret",
+        "embryo",
+        "endosperm",
+        "seed"
+      ],
+      "dev_stages": "种子到种子全生命周期：10大器官 × 61个连续发育时期",
+      "cultivar": "ZH11 (中花11, 粳稻)",
+      "modalities": [
+        "Stereo-seq",
+        "snRNA-seq",
+        "Gap-free genome assembly"
+      ],
+      "scale_resolution": "347,640 spatial bins + 851,725 nuclei; 119 cell types / 133 subtypes",
+      "data_summary": "纳米级空间转录组Stereo-seq（347,640 bins）+ 单细胞核转录组snRNA-seq（851,725核），精细注释119种主要细胞类型与133种亚型（含原胚至成熟胚分化轨迹、瞬时盾片邻近胚乳EAS、背腹轴外周胚乳DPE/VPE等），配套ZH11无间隙参考基因组。",
+      "known_portals_accessions": "DOI: 10.1016/j.cell.2026.09.023 (STOmicsDB / CNGBdb lifecycle portal)"
+    },
+    {
+      "id": "RICE-CAS1-02",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M1_PanOrgan",
+      "module_name": "模块一：跨器官/全生育期单细胞与空间多组学旗舰图谱",
+      "authors": "Wang X, Huang H, Jiang S, Kang J, Li D, ..., Liang Z, Gu X",
+      "year": 2025,
+      "title": "A single-cell multi-omics atlas of rice",
+      "journal": "Nature",
+      "doi": "10.1038/s41586-025-09251-0",
+      "pmid": "40634611",
+      "organ_tags": [
+        "pan-organ",
+        "shoot_apex",
+        "seed",
+        "flag_leaf",
+        "panicle",
+        "culm",
+        "leaf",
+        "crown_root",
+        "tiller_bud"
+      ],
+      "dev_stages": "8大营养与生殖器官（茎尖、授粉后约2周种子、剑叶、幼穗、茎秆、营养叶、冠根、分蘖芽）",
+      "cultivar": "Nipponbare (日本晴, 粳稻)",
+      "modalities": [
+        "10x Multiome",
+        "snRNA-seq",
+        "snATAC-seq"
+      ],
+      "scale_resolution": "116,564 dual-omics nuclei; 56 cell types",
+      "data_summary": "同一细胞核内同步捕获snRNA-seq与snATAC-seq（10x Chromium Multiome，116,564核，56种细胞类型），直接连接细胞类型特异顺式调控元件（ACR）与靶基因表达并构建全器官单细胞GRN。",
+      "known_portals_accessions": "GEO: GSE232863, GSE273875, GSE245410"
+    },
+    {
+      "id": "RICE-CAS1-03",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M1_PanOrgan",
+      "module_name": "模块一：跨器官/全生育期单细胞与空间多组学旗舰图谱",
+      "authors": "Yan H, ..., Marand AP, Schmitz RJ",
+      "year": 2025,
+      "title": "A single-cell rice atlas integrates multi-species data to reveal cis-regulatory evolution",
+      "journal": "Nature Plants",
+      "doi": "10.1038/s41477-025-02078-x",
+      "pmid": "40962852",
+      "organ_tags": [
+        "pan-organ",
+        "root",
+        "seedling",
+        "leaf",
+        "sheath",
+        "stem",
+        "panicle",
+        "spikelet",
+        "seed"
+      ],
+      "dev_stages": "9大水稻器官（根、苗、叶片、叶鞘、茎、分枝期幼穗、小穗、发育种子等）",
+      "cultivar": "Nipponbare (+ 玉米、高粱、谷子、二穗短柄草叶片对照)",
+      "modalities": [
+        "scATAC-seq",
+        "Slide-seq",
+        "ChIP-seq (H3K27me3)"
+      ],
+      "scale_resolution": "103,911 rice nuclei (126 cell states / 59 cell types) + 57,552 grass leaf nuclei",
+      "data_summary": "9器官scATAC-seq（103,911水稻核，126种细胞状态/59种主要细胞类型）+ Slide-seq空间转录组细胞定位验证 + 器官配对H3K27me3 ChIP-seq + 4种禾本科近缘植物叶片单细胞染色质对照。",
+      "known_portals_accessions": "PMCID: PMC12537502; Portal: http://ricescbase.com"
+    },
+    {
+      "id": "RICE-CAS1-04",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 1",
+      "module_code": "M1_PanOrgan",
+      "module_name": "模块一：跨器官/全生育期单细胞与空间多组学旗舰图谱",
+      "authors": "Wang Y, Huan Q, Li K, Qian W",
+      "year": 2021,
+      "title": "Single-cell transcriptome atlas of the leaf and root of rice seedlings",
+      "journal": "Journal of Genetics and Genomics",
+      "doi": "10.1016/j.jgg.2021.06.001",
+      "pmid": "34340913",
+      "organ_tags": [
+        "seedling",
+        "leaf",
+        "shoot",
+        "root",
+        "root_tip"
+      ],
+      "dev_stages": "苗期地上部（叶片/叶鞘基部）与根尖（正常木村B营养液对照 + 低氮/缺铁/NaCl可塑性对照）",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "10x scRNA-seq"
+      ],
+      "scale_resolution": "237,431 single cells (15 shoot cell types + 9 root cell types)",
+      "data_summary": "高通量原生质体10x scRNA-seq捕获237,431个单细胞，建立苗期地上部（15类细胞）与根尖（9类细胞）正常发育核心图谱及营养/盐胁迫下的细胞类型特异发育可塑性响应。",
+      "known_portals_accessions": "PMID: 34340913"
+    },
+    {
+      "id": "RICE-CAS1-05",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Liu Q, Liang Z, Feng D, ..., Lohmann JU, Gu X",
+      "year": 2021,
+      "title": "Transcriptional landscape of rice roots at the single-cell resolution",
+      "journal": "Molecular Plant",
+      "doi": "10.1016/j.molp.2020.12.014",
+      "pmid": "33352304",
+      "organ_tags": [
+        "root",
+        "root_tip",
+        "meristem"
+      ],
+      "dev_stages": "3日龄幼苗主根根尖（分生区、伸长区与早期成熟区）",
+      "cultivar": "Nipponbare (粳稻) & 93-11 (籼稻)",
+      "modalities": [
+        "10x scRNA-seq"
+      ],
+      "scale_resolution": ">20,000 protoplasts; 10 major root cell types",
+      "data_summary": "水稻首个单细胞根尖转录组图谱，解析表皮/根毛、外皮层、厚壁层、皮层、内皮层、中柱鞘与维管束等10大细胞类型分化轨迹，并对比籼粳亚种根细胞类型特异表达差异。",
+      "known_portals_accessions": "DOI: 10.1016/j.molp.2020.12.014"
+    },
+    {
+      "id": "RICE-CAS1-06",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Zhang T-Q, Chen Y, Liu Y, Lin W-H, Wang J-W",
+      "year": 2021,
+      "title": "Single-cell transcriptome atlas and chromatin accessibility landscape reveal differentiation trajectories in the rice root",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-021-22352-4",
+      "pmid": "33824350",
+      "organ_tags": [
+        "root",
+        "radicle",
+        "root_tip",
+        "quiescent_center"
+      ],
+      "dev_stages": "胚根/幼根5 mm根尖（含静止中心QC及各放射层组织）",
+      "cultivar": "水稻野生型根尖 (+ 拟南芥跨物种对比)",
+      "modalities": [
+        "10x scRNA-seq",
+        "ATAC-seq"
+      ],
+      "scale_resolution": "~27,000 cells (21 clusters / 9 major cell types) + bulk ATAC-seq",
+      "data_summary": "根尖原生质体10x scRNA-seq（约27,000细胞）结合根尖ATAC-seq染色质可及性测序，重构表皮、外皮层/皮层与维管分化轨迹及核心转录调控网络。",
+      "known_portals_accessions": "PMID: 33824350"
+    },
+    {
+      "id": "RICE-CAS1-07",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "辅助·调控/对比",
+      "tech_tier": "Tier 1",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Zhu M, Hsu C-W, ..., Benfey PN, Pandey BK",
+      "year": 2025,
+      "title": "Single-cell transcriptomics reveal how root tissues adapt to soil stress",
+      "journal": "Nature",
+      "doi": "10.1038/s41586-025-08941-z",
+      "pmid": "40369076",
+      "organ_tags": [
+        "root",
+        "exodermis",
+        "endodermis",
+        "stele"
+      ],
+      "dev_stages": "真实土壤生长主根（非压实正常土壤对照 vs 压实土壤）",
+      "cultivar": "水稻野生型及激素/木栓质屏障相关突变体",
+      "modalities": [
+        "10x scRNA-seq",
+        "Molecular Cartography (spatial ISH)"
+      ],
+      "scale_resolution": ">47,000 soil-grown root single cells + 100-plex spatial transcriptomics",
+      "data_summary": "真实土壤基质生长的水稻主根10x scRNA-seq（>47,000细胞）结合Molecular Cartography亚细胞空间转录组，精细解析外皮层/内皮层屏障分化及维管束激素径向信号。",
+      "known_portals_accessions": "PMCID: PMC12176638"
+    },
+    {
+      "id": "RICE-CAS1-08",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "辅助·调控/对比",
+      "tech_tier": "Tier 1",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Zhong L, Geng L, Xiang Y, ..., Liu H, Zhao Y, Lyu J",
+      "year": 2025,
+      "title": "Comparative spatial transcriptomics reveals root dryland adaptation mechanism in rice and HMGB1 as a key regulator",
+      "journal": "Molecular Plant",
+      "doi": "10.1016/j.molp.2025.04.001",
+      "pmid": "40195115",
+      "organ_tags": [
+        "coleoptilar_node",
+        "crown_root_primordium",
+        "root_tip"
+      ],
+      "dev_stages": "鞘叶节（冠根原基起始期、伸长期、突破表皮期）及根尖",
+      "cultivar": "水田灌溉稻 vs 陆稻（旱稻）代表生态型",
+      "modalities": [
+        "Stereo-seq"
+      ],
+      "scale_resolution": "Multi-stage spatial sections of coleoptilar nodes & root tips",
+      "data_summary": "水稻与陆稻鞘叶节及根尖Stereo-seq空间转录组对比图谱，原位捕获节内冠根（不定根）原基起始与突破各阶段的空间表达微环境及皮层/厚壁分化。",
+      "known_portals_accessions": "PMID: 40195115"
+    },
+    {
+      "id": "RICE-CAS1-09",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 2 + Tier 3",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Reynoso MA, Borowsky AT, ..., Bailey-Serres J",
+      "year": 2022,
+      "title": "Gene regulatory networks shape developmental plasticity of root cell types under water extremes in rice",
+      "journal": "Developmental Cell",
+      "doi": "10.1016/j.devcel.2022.04.011",
+      "pmid": "35504287",
+      "organ_tags": [
+        "root",
+        "meristem",
+        "cortex",
+        "endodermis",
+        "exodermis",
+        "stele"
+      ],
+      "dev_stages": "根系4大功能细胞群（增殖分生区、皮层/基本组织、内/外皮层、中柱/木质部；涵盖实验室、温室与大田发育）",
+      "cultivar": "细胞类型特异INTACT/TRAP转基因水稻标记系",
+      "modalities": [
+        "INTACT",
+        "ATAC-seq",
+        "TRAP-seq (translatome)"
+      ],
+      "scale_resolution": "Cell-type-resolved chromatin accessibility + ribosome-associated translatomes",
+      "data_summary": "免原生质体酶解的活体根细胞类型特异INTACT核分离 + ATAC-seq开放染色质 + TRAP-seq活跃翻译转录组图谱。",
+      "known_portals_accessions": "PMID: 35504287"
+    },
+    {
+      "id": "RICE-CAS1-10",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Kawai T, Shibata K, Akahoshi R, ..., Nakazono M, Inukai Y",
+      "year": 2022,
+      "title": "WUSCHEL-related homeobox family genes in rice control lateral root primordium size",
+      "journal": "PNAS",
+      "doi": "10.1073/pnas.2101846119",
+      "pmid": "34983834",
+      "organ_tags": [
+        "root",
+        "lateral_root_primordium"
+      ],
+      "dev_stages": "发育早期异型侧根原基（S型细短侧根原基 vs L型粗长可分枝侧根原基）",
+      "cultivar": "水稻野生型及WOX调控相关材料",
+      "modalities": [
+        "LCM-RNA-seq"
+      ],
+      "scale_resolution": "Laser microdissected S-type vs L-type lateral root primordia",
+      "data_summary": "激光显微切割分离水稻主根内两类异型侧根原基进行RNA-seq，揭示决定侧根原基尺寸与根系分枝可塑性的早期转录调控网络。",
+      "known_portals_accessions": "PMID: 34983834"
+    },
+    {
+      "id": "RICE-CAS1-11",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Lian X, ..., Hu F",
+      "year": 2024,
+      "title": "Spatiotemporal transcriptomic atlas of rhizome formation in Oryza longistaminata",
+      "journal": "Plant Biotechnology Journal",
+      "doi": "",
+      "pmid": "38345936",
+      "organ_tags": [
+        "rhizome",
+        "tiller",
+        "axillary_bud",
+        "meristem"
+      ],
+      "dev_stages": "腋芽起始至成形期的地下根状茎芽（rhizome）与地上分蘖芽（tiller）配对发育时期",
+      "cultivar": "长雄野生稻 (Oryza longistaminata, 多年生稻供体)",
+      "modalities": [
+        "Stereo-seq"
+      ],
+      "scale_resolution": "Stage-matched spatial transcriptomic sections of rhizomes and tillers",
+      "data_summary": "多年生野生稻根状茎芽与分蘖芽配对发育时期的Stereo-seq空间转录组图谱，解析薄壁细胞分生组织起始微环境（initiation niche）与维管束分化轨迹。",
+      "known_portals_accessions": "PMID: 38345936; PMCID: PMC11123419"
+    },
+    {
+      "id": "RICE-CAS1-12",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Han Y, Chu X, Yu H, Ma Y-K, Wang X-J, Qian W, Jiao Y",
+      "year": 2017,
+      "title": "Single-cell transcriptome analysis reveals widespread monoallelic gene expression in individual rice mesophyll cells",
+      "journal": "Science Bulletin",
+      "doi": "10.1016/j.scib.2017.09.011",
+      "pmid": "36659292",
+      "organ_tags": [
+        "leaf",
+        "mesophyll"
+      ],
+      "dev_stages": "幼苗叶片单个叶肉细胞",
+      "cultivar": "Nipponbare, 93-11 及正反交 F1 杂交种",
+      "modalities": [
+        "Plate/tube scRNA-seq"
+      ],
+      "scale_resolution": "Individual isolated mesophyll protoplasts with allele-specific SNP resolution",
+      "data_summary": "植物早期开创性单细胞全长RNA-seq，对单个叶肉原生质体进行高深度亲本等位基因分辨测序，揭示单个体细胞内随机单等位基因表达规律。",
+      "known_portals_accessions": "DOI: 10.1016/j.scib.2017.09.011"
+    },
+    {
+      "id": "RICE-CAS1-13",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Swift J, Luginbuhl LH, Hua L, ..., Hibberd JM, Ecker JR",
+      "year": 2024,
+      "title": "Exaptation of ancestral cell-identity networks enables C4 photosynthesis",
+      "journal": "Nature",
+      "doi": "10.1038/s41586-024-08204-3",
+      "pmid": "39567684",
+      "organ_tags": [
+        "leaf",
+        "shoot",
+        "bundle_sheath",
+        "mesophyll",
+        "epidermis"
+      ],
+      "dev_stages": "幼苗叶片去黄化光形态建成连续时间序列（暗培养及光照诱导多时间点）",
+      "cultivar": "水稻 (C3) 与高粱 (C4) 跨物种配对时间序列",
+      "modalities": [
+        "snRNA-seq",
+        "snATAC-seq"
+      ],
+      "scale_resolution": "Combinatorial indexing single-nucleus transcriptome + chromatin accessibility time-course",
+      "data_summary": "发育叶片去黄化多时间点单细胞核snRNA-seq与snATAC-seq图谱，解析水稻叶肉、维管束鞘、表皮、保卫细胞与维管组织的细胞身份调控网络。",
+      "known_portals_accessions": "PMID: 39567684"
+    },
+    {
+      "id": "RICE-CAS1-14",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 1 + Tier 2",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Yi J, Chen Y, Tian S, ..., Langdale JA, Wang J-W, Wang P",
+      "year": 2026,
+      "title": "Single-cell and tissue transcriptomes unveil factors regulating vein initiation and development in grass leaf primordia",
+      "journal": "The Plant Cell",
+      "doi": "10.1093/plcell/koag035",
+      "pmid": "41724166",
+      "organ_tags": [
+        "leaf_primordium",
+        "vein",
+        "procambium"
+      ],
+      "dev_stages": "早期叶原基（叶脉原形成层细胞起始与分化期）",
+      "cultivar": "水稻早期叶原基 (+ 玉米早期叶原基snRNA-seq跨物种对照)",
+      "modalities": [
+        "RNA-seq",
+        "snRNA-seq (comparative grass primordia)"
+      ],
+      "scale_resolution": "Early leaf primordia developmental & auxin-perturbed transcriptomes + snRNA-seq",
+      "data_summary": "水稻早期叶原基叶脉起始与生长素扰动组织转录组结合禾本科叶原基单细胞核图谱，鉴定控制禾本科叶脉起始与间距的核心转录因子。",
+      "known_portals_accessions": "DOI: 10.1093/plcell/koag035"
+    },
+    {
+      "id": "RICE-CAS1-15",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Hua L, Wang N, Stanley S, ..., Hibberd JM",
+      "year": 2025,
+      "title": "A transcription factor ensemble orchestrates bundle sheath expression in rice",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-025-62087-0",
+      "pmid": "40745110",
+      "organ_tags": [
+        "leaf",
+        "bundle_sheath",
+        "mesophyll",
+        "vein"
+      ],
+      "dev_stages": "第4叶发育成熟梯度S2–S7期（播后6–17 DAS）及成熟叶三类分离细胞",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "Cell-type separated RNA-seq",
+        "LCM-RNA-seq"
+      ],
+      "scale_resolution": "Purified mesophyll, bundle sheath & veins RNA-seq + S2-S7 stage LCM-RNA-seq",
+      "data_summary": "酶解/物理分离高纯度叶肉、维管束鞘与维管束三类细胞RNA-seq + 第4叶S2–S7六个连续发育阶段激光显微切割LCM-RNA-seq。",
+      "known_portals_accessions": "PMID: 40745110"
+    },
+    {
+      "id": "RICE-CAS1-16",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Sun J, Deng C, Dai X, ..., Li P, Sun X, Lu T",
+      "year": 2024,
+      "title": "Gene expression profiles in early leaf of rice (Oryza sativa) and foxtail millet (Setaria italica)",
+      "journal": "The Crop Journal",
+      "doi": "10.1016/j.cj.2024.02.013",
+      "pmid": "",
+      "organ_tags": [
+        "leaf_primordium",
+        "vein",
+        "stomata"
+      ],
+      "dev_stages": "早期叶原基连续发育阶段（P1–P5等）",
+      "cultivar": "Nipponbare (日本晴, + 谷子对照)",
+      "modalities": [
+        "LCM-RNA-seq"
+      ],
+      "scale_resolution": ">40,000 transcripts across early leaf primordia stages",
+      "data_summary": "卡诺固定淬灭结合激光显微切割LCM-RNA-seq捕获水稻极早期叶原基连续发育时期表达谱，解析叶脉形成、气孔发育与木栓质积累基因模块。",
+      "known_portals_accessions": "DOI: 10.1016/j.cj.2024.02.013"
+    },
+    {
+      "id": "RICE-CAS1-17",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Wang L, Czedik-Eysenberg A, Mertz RA, ..., Brutnell TP",
+      "year": 2014,
+      "title": "Comparative analyses of C4 and C3 photosynthesis in developing leaves of maize and rice",
+      "journal": "Nature Biotechnology",
+      "doi": "10.1038/nbt.3019",
+      "pmid": "25306245",
+      "organ_tags": [
+        "leaf"
+      ],
+      "dev_stages": "发育中第3/4幼叶从叶基部（分裂未分化区）到叶尖（成熟光合区）连续11个精细分段",
+      "cultivar": "水稻 (+ 玉米对照)",
+      "modalities": [
+        "Spatial-gradient deep RNA-seq"
+      ],
+      "scale_resolution": "11 contiguous developmental segments along developing leaf blade",
+      "data_summary": "经典高空间分辨率叶片发育连续梯度RNA-seq，沿单张发育叶基部至叶尖等分11段，完整捕获细胞分裂退出、叶绿体生物发生与光合建成动态。",
+      "known_portals_accessions": "PMID: 25306245"
+    },
+    {
+      "id": "RICE-CAS1-18",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 2",
+      "module_code": "M2_Vegetative",
+      "module_name": "模块二：营养生长发育（根系、冠根/侧根原基、分蘖/根状茎、叶片与叶枕）",
+      "authors": "Zhou L-J, Xiao L-T, Xue H-W",
+      "year": 2017,
+      "title": "Dynamic Cytology and Transcriptional Regulation of Rice Lamina Joint Development",
+      "journal": "Plant Physiology",
+      "doi": "10.1104/pp.17.00413",
+      "pmid": "28500269",
+      "organ_tags": [
+        "lamina_joint",
+        "leaf_angle"
+      ],
+      "dev_stages": "叶枕（Lamina joint）连续4个发育时期（起始期、薄壁分裂扩张期、厚壁次生壁增厚期、成熟衰老期）",
+      "cultivar": "ZH11 (中花11) 野生型及 lic1 突变体",
+      "modalities": [
+        "Time-series transcriptome"
+      ],
+      "scale_resolution": "4 sequential developmental stages of lamina joint",
+      "data_summary": "系统剖析决定水稻叶倾角株型的关键器官叶枕从形态建成、细胞壁增厚到成熟衰老全过程的动态转录调控网络。",
+      "known_portals_accessions": "PMID: 28500269"
+    },
+    {
+      "id": "RICE-CAS1-19",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Zong J, Wang L, Zhu L, ..., Liang W, Zhang D, Yuan Z",
+      "year": 2022,
+      "title": "A rice single-cell transcriptomic atlas defines the developmental trajectories of rice floret and inflorescence meristems",
+      "journal": "New Phytologist",
+      "doi": "10.1111/nph.18008",
+      "pmid": "35118670",
+      "organ_tags": [
+        "inflorescence",
+        "panicle",
+        "meristem",
+        "spikelet",
+        "floret"
+      ],
+      "dev_stages": "早期发育幼穗（花序分生组织、枝梗分生组织、小穗分生组织至小花器官原基分化期）",
+      "cultivar": "水稻野生型幼穗",
+      "modalities": [
+        "10x scRNA-seq"
+      ],
+      "scale_resolution": "37,571 single cells across inflorescence & floret meristems",
+      "data_summary": "幼穗原生质体10x scRNA-seq（37,571细胞），刻画腋生分生组织（枝梗/小穗分生组织）向小花分生组织及内外稃、浆片、雄蕊、雌蕊原基分化的连续发育轨迹。",
+      "known_portals_accessions": "PMID: 35118670"
+    },
+    {
+      "id": "RICE-CAS1-20",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Harrop TWR, Ud Din I, Gregis V, ..., Kater MM",
+      "year": 2016,
+      "title": "Gene expression profiling of reproductive meristem types in early rice inflorescences by laser microdissection",
+      "journal": "The Plant Journal",
+      "doi": "10.1111/tpj.13147",
+      "pmid": "26932536",
+      "organ_tags": [
+        "inflorescence",
+        "panicle",
+        "meristem",
+        "branch_meristem",
+        "spikelet_meristem"
+      ],
+      "dev_stages": "早期幼穗4类特异生殖分生组织：穗轴分生组织(RM)、一次枝梗分生组织(PBM)、伸长期PBM/腋生分生组织(ePBM/AM)、小穗分生组织(SM)",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "LCM-RNA-seq"
+      ],
+      "scale_resolution": "4 laser-microdissected reproductive meristem types",
+      "data_summary": "利用激光显微切割精确剥离水稻幼穗极早期4种决定穗分枝与穗粒数的分生组织类型进行RNA-seq，建立高纯度分生组织身份转换参考谱。",
+      "known_portals_accessions": "PMID: 26932536"
+    },
+    {
+      "id": "RICE-CAS1-21",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Liu X, Zhou S, Wang W, ..., Zhou D-X",
+      "year": 2015,
+      "title": "Regulation of histone methylation and reprogramming of gene expression in the rice inflorescence meristem",
+      "journal": "The Plant Cell",
+      "doi": "10.1105/tpc.15.00201",
+      "pmid": "25957386",
+      "organ_tags": [
+        "SAM",
+        "inflorescence_meristem",
+        "panicle"
+      ],
+      "dev_stages": "成花转变前后：营养期茎端分生组织（SAM） vs 生殖期花序分生组织（IM, 1–2 mm幼穗）",
+      "cultivar": "ZH11 野生型及 sdg711 / jmj703 突变体",
+      "modalities": [
+        "ChIP-seq (H3K27me3, H3K4me3)",
+        "RNA-seq"
+      ],
+      "scale_resolution": "Genome-wide bivalent histone methylation + transcriptome across SAM-to-IM transition",
+      "data_summary": "绘制水稻营养期SAM向生殖期花序分生组织IM转换过程中的H3K27me3与H3K4me3二价染色质修饰重编程及基因激活图谱。",
+      "known_portals_accessions": "PMID: 25957386"
+    },
+    {
+      "id": "RICE-CAS1-22",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Zhang Y-C, Liao J-Y, Li Z-Y, ..., Chen Y-Q",
+      "year": 2014,
+      "title": "Genome-wide screening and functional analysis identify a large number of long noncoding RNAs involved in the sexual reproduction of rice",
+      "journal": "Genome Biology",
+      "doi": "10.1186/s13059-014-0512-1",
+      "pmid": "25517485",
+      "organ_tags": [
+        "anther",
+        "pistil",
+        "seed",
+        "shoot"
+      ],
+      "dev_stages": "花药、雌蕊、授粉后发育种子及营养期地上部对照",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "Strand-specific whole-transcriptome ssRNA-seq"
+      ],
+      "scale_resolution": "Multi-organ reproductive lncRNA (lincRNA & lncNAT) & mRNA atlas",
+      "data_summary": "链特异性高深度全转录组测序ssRNA-seq，系统鉴定水稻花药、雌蕊和早期种子高度特异表达的生殖长链非编码RNA目录。",
+      "known_portals_accessions": "PMID: 25517485; PMCID: PMC4253996"
+    },
+    {
+      "id": "RICE-CAS1-23",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Johnson C, Kasprzewska A, Tennessen K, ..., Sundaresan V, Vance V, Bowman LH",
+      "year": 2009,
+      "title": "Clusters and superclusters of phased small RNAs in the developing inflorescence of rice",
+      "journal": "Genome Research",
+      "doi": "10.1101/gr.089854.108",
+      "pmid": "19584097",
+      "organ_tags": [
+        "inflorescence",
+        "panicle",
+        "anther"
+      ],
+      "dev_stages": "发育中的生殖花序/幼穗（对比营养器官）",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "Deep sRNA-seq"
+      ],
+      "scale_resolution": "Genome-wide reproductive 21-nt & 24-nt phasiRNA clusters",
+      "data_summary": "生殖花序深度sRNA-seq奠基之作，首次在水稻发育花序发现由miR2118和miR2275触发的数千个21-nt与24-nt生殖分相小RNA（phasiRNA）基因簇与超簇。",
+      "known_portals_accessions": "PMID: 19584097"
+    },
+    {
+      "id": "RICE-CAS1-24",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 2",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Song X, Li P, Zhai J, ..., Meyers BC, Cao X",
+      "year": 2012,
+      "title": "Roles of DCL4 and DCL3b in rice phased small RNA biogenesis",
+      "journal": "The Plant Journal",
+      "doi": "10.1111/j.1365-313X.2011.04805.x",
+      "pmid": "21973320",
+      "organ_tags": [
+        "panicle",
+        "spikelet",
+        "anther"
+      ],
+      "dev_stages": "发育幼穗与小穗（减数分裂前后窗口）",
+      "cultivar": "水稻野生型及 osdcl4 / osdcl3b 突变体",
+      "modalities": [
+        "sRNA-seq",
+        "PARE (Degradome-seq)",
+        "mRNA-seq"
+      ],
+      "scale_resolution": "Deep reproductive sRNA + degradome cleavage + mRNA profiling",
+      "data_summary": "发育幼穗/小穗深度sRNA-seq、降解组PARE与RNA-seq联合解析水稻21-nt与24-nt生殖phasiRNA前体加工生物合成网络。",
+      "known_portals_accessions": "PMID: 21973320"
+    },
+    {
+      "id": "RICE-CAS1-25",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 2",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Araki S, Le NT, Koizumi K, ..., Nonomura K-I, Komiya R",
+      "year": 2020,
+      "title": "miR2118-dependent U-rich phasiRNA production in rice anther wall development",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-020-16637-3",
+      "pmid": "32561756",
+      "organ_tags": [
+        "anther",
+        "tapetum",
+        "meiocyte"
+      ],
+      "dev_stages": "花药按长度精确分期：减数分裂前期、减数分裂期、单核小孢子期",
+      "cultivar": "水稻野生型及 mir2118 家族敲除突变体",
+      "modalities": [
+        "Stage-resolved sRNA-seq",
+        "mRNA-seq"
+      ],
+      "scale_resolution": "Multi-stage developing anther sRNA + mRNA time-series",
+      "data_summary": "按花药发育阶段精细分期的sRNA-seq与mRNA-seq，解析花药壁（表皮、药室内壁、中层、绒毡层）发育与减数分裂的时空动态。",
+      "known_portals_accessions": "PMID: 32561756"
+    },
+    {
+      "id": "RICE-CAS1-26",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2 + Tier 3",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Tamotsu H, Koizumi K, Briones AV, Komiya R",
+      "year": 2023,
+      "title": "Spatial distribution of three ARGONAUTEs regulates the anther phasiRNA pathway",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-023-38881-z",
+      "pmid": "37286590",
+      "organ_tags": [
+        "anther",
+        "meiocyte",
+        "anther_wall"
+      ],
+      "dev_stages": "减数分裂前期与减数分裂期发育花药（生殖细胞 vs 体细胞花药壁区室分工）",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "RIP-seq (MEL1, AGO1b, AGO1d)",
+        "sRNA-seq"
+      ],
+      "scale_resolution": "Compartment-resolved Argonaute-bound small RNAomes across anther stages",
+      "data_summary": "靶向生殖细胞特异MEL1及体细胞花药壁富集AGO1b/AGO1d的RIP-seq结合分期sRNA-seq，在蛋白质装载层面解析花药各细胞层小RNA空间分工。",
+      "known_portals_accessions": "PMID: 37286590"
+    },
+    {
+      "id": "RICE-CAS1-27",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M3_Inflorescence_Male",
+      "module_name": "模块三：生殖发育（一）——花序/幼穗分生组织、小穗与花药/花粉发育",
+      "authors": "Xue F, Zhang J, Wu D, ..., Gao H, Liang W",
+      "year": 2024,
+      "title": "m6A demethylase OsALKBH5 is required for double-strand break formation and repair by affecting mRNA stability in rice meiosis",
+      "journal": "New Phytologist",
+      "doi": "10.1111/nph.19976",
+      "pmid": "39044689",
+      "organ_tags": [
+        "anther",
+        "meiocyte"
+      ],
+      "dev_stages": "减数分裂期花药（小孢子母细胞减数分裂前中期）",
+      "cultivar": "水稻野生型及 osalkbh5 突变体",
+      "modalities": [
+        "m6A-seq (MeRIP-seq)",
+        "RNA-seq"
+      ],
+      "scale_resolution": "Meiotic anther transcriptome-wide m6A methylome + RNA-seq",
+      "data_summary": "绘制水稻减数分裂期花药全转录组m6A RNA甲基化修饰图谱与配对RNA-seq，揭示m6A去甲基化调控雄性减数分裂DSB形成与修复基因mRNA稳定性的机制。",
+      "known_portals_accessions": "PMID: 39044689"
+    },
+    {
+      "id": "RICE-CAS1-28",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱 (用户示例2)",
+      "tech_tier": "Tier 1",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Li C, Zhang S, Yan X, Cheng P, Yu H",
+      "year": 2023,
+      "title": "Single-nucleus sequencing deciphers developmental trajectories in rice pistils",
+      "journal": "Developmental Cell",
+      "doi": "10.1016/j.devcel.2023.03.004",
+      "pmid": "37028425",
+      "organ_tags": [
+        "pistil",
+        "ovule",
+        "carpel",
+        "female_gametophyte",
+        "egg_cell",
+        "central_cell"
+      ],
+      "dev_stages": "授粉前成熟发育期的完整雌蕊（含胚囊、胚珠珠被/珠心、心皮壁、花柱与维管束）",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "10x snRNA-seq"
+      ],
+      "scale_resolution": "~15,000 nuclei; 13 distinct cell types (1N gametophyte + 2N sporophyte)",
+      "data_summary": "授粉前水稻雌蕊10x snRNA-seq（约15,000核，13类细胞），首次同时重构单倍体（1N）雌配子体（卵细胞、助细胞、中央细胞、反足细胞）与二倍体（2N）胚珠/心皮组织的发育轨迹。",
+      "known_portals_accessions": "PMID: 37028425"
+    },
+    {
+      "id": "RICE-CAS1-29",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Anderson SN, Johnson CS, Jones DS, ..., Russell SD, Sundaresan V",
+      "year": 2013,
+      "title": "Transcriptomes of isolated Oryza sativa gametes characterized by deep sequencing: evidence for distinct sex-dependent chromatin and epigenetic states before fertilization",
+      "journal": "The Plant Journal",
+      "doi": "10.1111/tpj.12336",
+      "pmid": "24215296",
+      "organ_tags": [
+        "egg_cell",
+        "sperm_cell",
+        "pollen_vegetative_cell",
+        "gamete"
+      ],
+      "dev_stages": "受精前活体分离的三大单倍体生殖细胞：卵细胞、精细胞、花粉营养细胞",
+      "cultivar": "Kitaake / Nipponbare (粳稻)",
+      "modalities": [
+        "Isolated unicellular cell-type deep RNA-seq"
+      ],
+      "scale_resolution": "Pure isolated egg cells, sperm cells, and pollen vegetative cells (~36,000 genes profiled)",
+      "data_summary": "活体显微分离纯化水稻卵细胞、精细胞与花粉营养细胞的深度RNA-seq，确立受精前雌雄配子性别特异转录与表观状态基线。",
+      "known_portals_accessions": "PMID: 24215296"
+    },
+    {
+      "id": "RICE-CAS1-30",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Anderson SN, Johnson CS, Chesnut J, ..., Russell SD, Sundaresan V",
+      "year": 2017,
+      "title": "The Zygotic Transition Is Initiated in Unicellular Plant Zygotes with Asymmetric Activation of Parental Genomes",
+      "journal": "Developmental Cell",
+      "doi": "10.1016/j.devcel.2017.10.005",
+      "pmid": "29112853",
+      "organ_tags": [
+        "zygote",
+        "egg_cell",
+        "sperm_cell"
+      ],
+      "dev_stages": "受精后单细胞合子（2.5 HAP、5 HAP、9 HAP，第一次合子分裂前）及雌雄配子",
+      "cultivar": "Kitaake 自交系 & Kitaake × IR50 (粳 × 籼) 杂交合子",
+      "modalities": [
+        "Unicellular isolated zygote time-series RNA-seq (allele-resolved)"
+      ],
+      "scale_resolution": "Time-staged unicellular zygotes at 2.5, 5, and 9 hours after pollination",
+      "data_summary": "显微分离单细胞合子受精后2.5、5、9 HAP连续时间序列RNA-seq（含父母本SNP等位分辨），首次描绘植物单细胞合子基因组激活（ZGA/MZT）及亲本基因组不对称激活图谱。",
+      "known_portals_accessions": "PMID: 29112853"
+    },
+    {
+      "id": "RICE-CAS1-31",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Johnson CS, Conrad LJ, Patel R, ..., Sundaresan V",
+      "year": 2018,
+      "title": "Reproductive Long Intergenic Noncoding RNAs in Rice Exhibit Male Gamete Specificity and Polycomb Repressive Complex 2-Mediated Repression",
+      "journal": "Plant Physiology",
+      "doi": "10.1104/pp.17.01269",
+      "pmid": "29794019",
+      "organ_tags": [
+        "sperm_cell",
+        "egg_cell",
+        "pollen_vegetative_cell",
+        "zygote"
+      ],
+      "dev_stages": "显微分离精细胞、卵细胞、花粉营养细胞与单细胞合子",
+      "cultivar": "Kitaake",
+      "modalities": [
+        "Unicellular gamete/zygote deep RNA-seq (lincRNA atlas)"
+      ],
+      "scale_resolution": "Isolated rice gametes & zygotes lincRNA repertoire",
+      "data_summary": "水稻分离配子与合子长链基因间非编码RNA（lincRNA）专谱，揭示精细胞高度特异表达及体细胞PRC2介导抑制的生殖lincRNA类群。",
+      "known_portals_accessions": "PMID: 29794019"
+    },
+    {
+      "id": "RICE-CAS1-32",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Zhou S, Jiang W, Zhao Y, Zhou D-X",
+      "year": 2019,
+      "title": "Single-cell three-dimensional genome structures of rice gametes and unicellular zygotes",
+      "journal": "Nature Plants",
+      "doi": "10.1038/s41477-019-0471-3",
+      "pmid": "31332313",
+      "organ_tags": [
+        "egg_cell",
+        "sperm_cell",
+        "zygote",
+        "mesophyll"
+      ],
+      "dev_stages": "单个卵细胞、精细胞、受精后单细胞合子及幼苗叶肉单细胞",
+      "cultivar": "ZH11 / 华中农大粳稻体系",
+      "modalities": [
+        "Single-cell Hi-C (scHi-C)"
+      ],
+      "scale_resolution": "Individual isolated rice gametes, unicellular zygotes & mesophyll single-cell 3D genomes",
+      "data_summary": "植物生殖细胞单细胞三维基因组scHi-C里程碑，发现卵细胞与合子特有的致密沉默中心（Compact Silent Centre, CSC）及其在受精合子ZGA过程中的空间重组。",
+      "known_portals_accessions": "PMID: 31332313"
+    },
+    {
+      "id": "RICE-CAS1-33",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Park K, Kim MY, Vickers M, ..., Zilberman D, Choi Y, Fischer RL",
+      "year": 2016,
+      "title": "DNA demethylation is initiated in the central cells of Arabidopsis and rice",
+      "journal": "PNAS",
+      "doi": "10.1073/pnas.1619047114",
+      "pmid": "27994143",
+      "organ_tags": [
+        "central_cell",
+        "egg_cell",
+        "female_gametophyte"
+      ],
+      "dev_stages": "受精前显微分离的雌配子体中央细胞（胚乳前体）与卵细胞（胚胎前体）",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "Ultra-low-input BS-seq (DNA methylome)"
+      ],
+      "scale_resolution": "Isolated rice central cells and egg cells single-base methylomes",
+      "data_summary": "显微分离水稻中央细胞与卵细胞全基因组单碱基甲基化BS-seq，直接证明胚乳母本去甲基化在受精前中央细胞即已启动。",
+      "known_portals_accessions": "PMID: 27994143"
+    },
+    {
+      "id": "RICE-CAS1-34",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Kim MY, Ono A, Scholten S, ..., Okamoto T, Fischer RL",
+      "year": 2019,
+      "title": "DNA demethylation by ROS1a in rice vegetative cells promotes methylation in sperm",
+      "journal": "PNAS",
+      "doi": "10.1073/pnas.1821435116",
+      "pmid": "31000601",
+      "organ_tags": [
+        "sperm_cell",
+        "pollen_vegetative_cell",
+        "pollen"
+      ],
+      "dev_stages": "成熟花粉分离的精细胞与花粉营养细胞",
+      "cultivar": "Nipponbare 野生型及 ros1a 突变体",
+      "modalities": [
+        "Low-input BS-seq (DNA methylome)"
+      ],
+      "scale_resolution": "Isolated sperm & pollen vegetative cell whole-genome methylomes",
+      "data_summary": "测定水稻精细胞与花粉营养细胞全基因组BS-seq甲基化图谱，揭示营养细胞ROS1a去甲基化跨细胞强化精细胞非CG甲基化的机制。",
+      "known_portals_accessions": "PMID: 31000601"
+    },
+    {
+      "id": "RICE-CAS1-35",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 2",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Li C, Xu H, Fu F-F, Russell SD, Sundaresan V, Gent JI",
+      "year": 2020,
+      "title": "Genome-wide redistribution of 24-nt siRNAs in rice gametes",
+      "journal": "Genome Research",
+      "doi": "10.1101/gr.253674.119",
+      "pmid": "31896557",
+      "organ_tags": [
+        "egg_cell",
+        "sperm_cell",
+        "ovary"
+      ],
+      "dev_stages": "显微分离卵细胞、精细胞、开花前子房及幼苗对照",
+      "cultivar": "Kitaake",
+      "modalities": [
+        "Ultra-low-input sRNA-seq"
+      ],
+      "scale_resolution": "Isolated rice egg & sperm cell small RNAomes",
+      "data_summary": "显微分离水稻雌雄配子微量sRNA-seq，揭示卵细胞、精细胞与子房之间24-nt siRNA（含siren位点）截然不同的全基因组分布格局。",
+      "known_portals_accessions": "PMID: 31896557"
+    },
+    {
+      "id": "RICE-CAS1-36",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 2",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Li C, Gent JI, Xu H, Fu H, Russell SD, Sundaresan V",
+      "year": 2022,
+      "title": "Resetting of the 24-nt siRNA landscape in rice zygotes",
+      "journal": "Genome Research",
+      "doi": "10.1101/gr.275981.121",
+      "pmid": "34949668",
+      "organ_tags": [
+        "zygote",
+        "ovary"
+      ],
+      "dev_stages": "受精后9 HAP显微分离单细胞合子与授粉后子房",
+      "cultivar": "Kitaake",
+      "modalities": [
+        "Ultra-low-input sRNA-seq"
+      ],
+      "scale_resolution": "Isolated 9 HAP unicellular rice zygotes small RNAome",
+      "data_summary": "受精后9 HAP单细胞合子超微量sRNA-seq，揭示合子24-nt siRNA迅速重设为卵细胞/母本主导模式并激活新合子特异位点。",
+      "known_portals_accessions": "PMID: 34949668"
+    },
+    {
+      "id": "RICE-CAS1-37",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Zhou S, Li X, Liu Q, ..., Wu A, Zhou D-X",
+      "year": 2021,
+      "title": "DNA demethylases remodel DNA methylation in rice gametes and zygote and are required for reproduction",
+      "journal": "Molecular Plant",
+      "doi": "10.1016/j.molp.2021.06.006",
+      "pmid": "34116223",
+      "organ_tags": [
+        "egg_cell",
+        "sperm_cell",
+        "zygote",
+        "globular_embryo"
+      ],
+      "dev_stages": "卵细胞、精细胞、单细胞合子及球形期幼胚",
+      "cultivar": "野生型及 DNA 去甲基化酶突变体 dng701 / dng702 / dng704",
+      "modalities": [
+        "Single-cell/ultra-low-input BS-seq",
+        "Low-input RNA-seq"
+      ],
+      "scale_resolution": "Gamete-to-zygote-to-globular embryo DNA methylomes & transcriptomes",
+      "data_summary": "单细胞/超微量BS-seq与RNA-seq联合追踪水稻配子、合子至球形胚的DNA甲基化动态重编程及对ZGA基因激活的作用。",
+      "known_portals_accessions": "PMID: 34116223"
+    },
+    {
+      "id": "RICE-CAS1-38",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Liu Q, Ma X, Li X, ..., Zhao Y, Zhou D-X",
+      "year": 2023,
+      "title": "Paternal DNA methylation is remodeled to maternal levels in rice zygote",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-023-42394-0",
+      "pmid": "37852973",
+      "organ_tags": [
+        "zygote",
+        "early_embryo",
+        "globular_embryo"
+      ],
+      "dev_stages": "杂交水稻单细胞合子、早期多细胞胚与球形胚",
+      "cultivar": "籼粳杂交体系（父母本等位SNP分辨）",
+      "modalities": [
+        "Allele-specific ultra-low-input BS-seq",
+        "Low-input histone modification profiling"
+      ],
+      "scale_resolution": "Parent-of-origin resolved DNA methylomes & chromatin marks in zygotes and early embryos",
+      "data_summary": "亲本等位基因分辨BS-seq与组蛋白修饰测序，证明水稻受精后父本基因组DNA甲基化在单细胞合子阶段即向母本水平重塑。",
+      "known_portals_accessions": "PMID: 37852973"
+    },
+    {
+      "id": "RICE-CAS1-39",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "辅助·调控/对比",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M4_Pistil_Gamete_Zygote",
+      "module_name": "模块四：生殖发育（二）——雌蕊/胚珠、单细胞配子与受精合子激活 ZGA",
+      "authors": "Khanday I et al. (2019 Nature; 2023 New Phytol) & Ren H et al. (2024 Nature Plants), Sundaresan Lab",
+      "year": 2024,
+      "title": "A male-expressed rice embryogenic trigger redirected for asexual propagation through seeds / OsBBM1 & OsWOX9A embryogenesis initiation suite",
+      "journal": "Nature / New Phytologist / Nature Plants",
+      "doi": "10.1038/s41586-018-0785-8; 10.1111/nph.18774; 10.1038/s41477-024-01848-z",
+      "pmid": "30542157; 36797797",
+      "organ_tags": [
+        "egg_cell",
+        "zygote",
+        "embryo",
+        "somatic_embryo"
+      ],
+      "dev_stages": "受精卵胚胎发生启动期、孤雌生殖未受精胚及体细胞胚诱导连续时间点",
+      "cultivar": "Kitaake 野生型及 BBM1 / WOX9A 调控材料",
+      "modalities": [
+        "ChIP-seq",
+        "Time-series RNA-seq"
+      ],
+      "scale_resolution": "OsBBM1 genome-wide ChIP-seq + auxin/embryogenesis induction time-course RNA-seq",
+      "data_summary": "解析父本传递的OsBBM1与印记基因OsWOX9A在卵细胞受精后启动胚胎发生、生长素合成及极性建立的ChIP-seq与时间序列RNA-seq数据集。",
+      "known_portals_accessions": "PMID: 30542157, 36797797"
+    },
+    {
+      "id": "RICE-CAS1-40",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱 (用户示例1)",
+      "tech_tier": "Tier 1",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Xu X, Yang T, Wei W, Zhou J, Tang L, ..., Li X, Bai A-N, Liu C-M",
+      "year": 2026,
+      "title": "Single-nucleus and spatial transcriptomics reveal dynamic cell differentiation and storage product accumulation in rice endosperm",
+      "journal": "The Plant Cell",
+      "doi": "10.1093/plcell/koag320",
+      "pmid": "",
+      "organ_tags": [
+        "endosperm",
+        "caryopsis",
+        "aleurone",
+        "subaleurone",
+        "starchy_endosperm",
+        "embryo",
+        "pericarp"
+      ],
+      "dev_stages": "授粉后发育颖果 2, 5, 8, 12 DAP 四个关键时期（游离核期、细胞化、糊粉层/淀粉胚乳分化、储藏物质高速积累）",
+      "cultivar": "ZH11 (中花11, 粳稻)",
+      "modalities": [
+        "snRNA-seq",
+        "Stereo-seq"
+      ],
+      "scale_resolution": "177,820 nuclei (24 clusters / 12 cell types) + 60,003 spatial spots (7 anatomical regions)",
+      "data_summary": "ZH11发育颖果2/5/8/12 DAP四时期snRNA-seq（177,820核，12类细胞）+ Stereo-seq空间转录组（60,003 spots，7大解剖区），重构糊粉层与淀粉胚乳分化轨迹及淀粉/储藏蛋白异步沉积网络。",
+      "known_portals_accessions": "Portal: https://www.ricecaryopsis.com/ (DOI: 10.1093/plcell/koag320)"
+    },
+    {
+      "id": "RICE-CAS1-41",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 1 + Tier 2",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Liu Y, Wang H, Xu M, ..., Wang Z, Bu Q",
+      "year": 2026,
+      "title": "A single-nucleus transcriptomic atlas reveals distinct cell identities and key regulators of cellular differentiation during early rice seed development",
+      "journal": "Journal of Integrative Plant Biology",
+      "doi": "10.1111/jipb.70373",
+      "pmid": "42605496",
+      "organ_tags": [
+        "seed",
+        "caryopsis",
+        "embryo",
+        "endosperm",
+        "embryo_endosperm_interface"
+      ],
+      "dev_stages": "早期发育水稻种子/颖果（早期胚胎器官分化与胚乳细胞化分化窗口）",
+      "cultivar": "水稻野生型及 osbzr4 突变体",
+      "modalities": [
+        "snRNA-seq",
+        "bulk RNA-seq"
+      ],
+      "scale_resolution": "67,922 single nuclei + bulk RNA-seq",
+      "data_summary": "早期水稻种子snRNA-seq（67,922核）与bulk RNA-seq，精细解构早期胚、胚乳及新界定的胚-胚乳界面（EEI）特化细胞域，并含osbzr4突变体单核验证。",
+      "known_portals_accessions": "PMID: 42605496"
+    },
+    {
+      "id": "RICE-CAS1-42",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 3",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Tonosaki K, Susaki D, Morinaka H, ..., Kawakatsu T, Kinoshita T",
+      "year": 2024,
+      "title": "Multilayered epigenetic control of persistent and stage-specific imprinted genes in rice endosperm",
+      "journal": "Nature Plants",
+      "doi": "10.1038/s41477-024-01754-4",
+      "pmid": "39080502",
+      "organ_tags": [
+        "endosperm",
+        "seed"
+      ],
+      "dev_stages": "5 DAP 胚乳单核图谱 + 授粉后多时间点（3, 5, 7 DAP等）正反交胚乳发育序列",
+      "cultivar": "Nipponbare × 93-11 / Kasalath 等正反交杂交种",
+      "modalities": [
+        "snRNA-seq",
+        "Time-course allele-specific RNA-seq",
+        "WGBS/EM-seq",
+        "ChIP-seq (H3K27me3, H3K9me2, H3K4me3, H3K36me3)",
+        "ATAC-seq"
+      ],
+      "scale_resolution": "~14,000 endosperm nuclei (12 clusters / 4 cell groups) + multi-stage allele-resolved multi-epigenomes",
+      "data_summary": "5 DAP水稻胚乳snRNA-seq（约14,000核）结合正反交多发育时期胚乳RNA-seq、全基因组甲基化及4种组蛋白修饰ChIP-seq与ATAC-seq，解析持续性与时期特异印记基因的多层表观调控。",
+      "known_portals_accessions": "PMID: 39080502"
+    },
+    {
+      "id": "RICE-CAS1-43",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Yao J, Chu Q, Guo X, Shao W, Shang N, ..., Fan L",
+      "year": 2024,
+      "title": "Spatiotemporal transcriptomic landscape of rice embryonic cells during seed germination",
+      "journal": "Developmental Cell",
+      "doi": "10.1016/j.devcel.2024.05.016",
+      "pmid": "38848718",
+      "organ_tags": [
+        "embryo",
+        "scutellum",
+        "coleoptile",
+        "radicle",
+        "seed_germination"
+      ],
+      "dev_stages": "种子吸胀萌发期水稻胚胎：6, 24, 36, 48 HAI（吸胀后小时数）四个阶段",
+      "cultivar": "水稻野生型萌发胚",
+      "modalities": [
+        "Stereo-seq (single-cell segmented)",
+        "10x scRNA-seq"
+      ],
+      "scale_resolution": "4 germination stages Stereo-seq (cell-segmented) + 10x scRNA-seq",
+      "data_summary": "水稻种子吸胀萌发6、24、36、48 HAI连续四时期胚胎Stereo-seq空间转录组（深度学习细胞分割）+ 10x scRNA-seq联合图谱。",
+      "known_portals_accessions": "PMID: 38848718; STOmicsDB: STT0000049"
+    },
+    {
+      "id": "RICE-CAS1-44",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Zhu M, Zhang M, Huang K, ..., Hu P, Wei X",
+      "year": 2024,
+      "title": "Single-cell transcriptome sequencing reveals the mechanism regulating rice plumule development",
+      "journal": "The Crop Journal",
+      "doi": "10.1016/j.cj.2024.04.009",
+      "pmid": "",
+      "organ_tags": [
+        "plumule",
+        "embryo",
+        "shoot_primordium"
+      ],
+      "dev_stages": "种子发育/萌发早期胚芽（Plumule）",
+      "cultivar": "Zhongjiazao 17 (中嘉早17, 早籼稻)",
+      "modalities": [
+        "10x scRNA-seq"
+      ],
+      "scale_resolution": "15 clusters / 13 plumule cell types",
+      "data_summary": "早籼稻种子胚芽10x scRNA-seq（15簇/13种细胞类型：叶原基、前原形成层、木质部、维管束鞘、保卫细胞等），揭示ABA与生长素在早期胚芽维管与叶片分化中的协调。",
+      "known_portals_accessions": "DOI: 10.1016/j.cj.2024.04.009"
+    },
+    {
+      "id": "RICE-CAS1-45",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Zemach A, Kim MY, Silva P, ..., Zilberman D",
+      "year": 2010,
+      "title": "Local DNA hypomethylation activates genes in rice endosperm",
+      "journal": "PNAS",
+      "doi": "10.1073/pnas.1009695107",
+      "pmid": "20937895",
+      "organ_tags": [
+        "endosperm",
+        "embryo",
+        "root",
+        "shoot"
+      ],
+      "dev_stages": "乳熟期分离胚乳与胚胎，对比幼苗根与地上部",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "Whole-genome BS-seq",
+        "RNA-seq"
+      ],
+      "scale_resolution": "Single-base methylomes + transcriptomes of endosperm, embryo, root, and shoot",
+      "data_summary": "水稻胚乳、胚胎、根与地上部全基因组单碱基BS-seq与RNA-seq里程碑研究，揭示水稻胚乳局部DNA去甲基化激活储藏物基因表达的机制。",
+      "known_portals_accessions": "PMID: 20937895; PMCID: PMC2972920"
+    },
+    {
+      "id": "RICE-CAS1-46",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Rodrigues JA, Ruan R, Nishimura T, ..., Fischer RL, Zilberman D",
+      "year": 2013,
+      "title": "Imprinted expression of genes and small RNA is associated with localized hypomethylation of maternal alleles in rice endosperm",
+      "journal": "PNAS",
+      "doi": "10.1073/pnas.1306164110",
+      "pmid": "23613580",
+      "organ_tags": [
+        "endosperm",
+        "embryo"
+      ],
+      "dev_stages": "授粉后 7–8 DAF 分离胚乳与胚胎",
+      "cultivar": "Nipponbare × Kitaake 正反交杂交种",
+      "modalities": [
+        "Allele-specific BS-seq",
+        "RNA-seq",
+        "sRNA-seq"
+      ],
+      "scale_resolution": "Reciprocal hybrid 7-8 DAF endosperm & embryo methylome + transcriptome + sRNAome",
+      "data_summary": "正反交7–8 DAF胚乳与胚胎等位基因分辨BS-seq、RNA-seq和sRNA-seq三联数据，系统鉴定印记编码基因与母本偏向印记24-nt小RNA位点。",
+      "known_portals_accessions": "PMID: 23613580"
+    },
+    {
+      "id": "RICE-CAS1-47",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Chen C, Li T, Zhu S, ..., Liu Q-Q, E Z",
+      "year": 2018,
+      "title": "Characterization of Imprinted Genes in Rice Reveals Conservation of Regulation and Imprinting with Other Plant Species",
+      "journal": "Plant Physiology",
+      "doi": "10.1104/pp.17.01621",
+      "pmid": "29914891",
+      "organ_tags": [
+        "endosperm"
+      ],
+      "dev_stages": "授粉后 5 DAF 细胞化完成期早期胚乳",
+      "cultivar": "多组栽培稻正反交组合 + 栽培稻 × 普通野生稻 (O. rufipogon) 正反交",
+      "modalities": [
+        "Reciprocal cross endosperm deep RNA-seq",
+        "Whole-genome resequencing"
+      ],
+      "scale_resolution": "Multi-cross 5 DAF endosperm allele-specific transcriptomes",
+      "data_summary": "跨多组栽培稻及野生稻正反交5 DAF胚乳深度RNA-seq，建立高置信度水稻保守基因组印记目录。",
+      "known_portals_accessions": "PMID: 29914891"
+    },
+    {
+      "id": "RICE-CAS1-48",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "辅助·调控/对比",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Tonosaki K, ..., Kinoshita T",
+      "year": 2021,
+      "title": "Mutation of the imprinted gene OsEMF2a induces autonomous endosperm development and delayed cellularization in rice",
+      "journal": "The Plant Cell",
+      "doi": "10.1093/plcell/koaa006",
+      "pmid": "33751094",
+      "organ_tags": [
+        "ovary",
+        "caryopsis",
+        "endosperm"
+      ],
+      "dev_stages": "未受精子房及受精后早期颖果/胚乳细胞化阶段",
+      "cultivar": "Nipponbare 野生型及 osemf2a 突变体",
+      "modalities": [
+        "ChIP-seq (H3K27me3)",
+        "RNA-seq"
+      ],
+      "scale_resolution": "Developing caryopsis H3K27me3 ChIP-seq + stage RNA-seq",
+      "data_summary": "解析PRC2核心印记组分OsEMF2a抑制未受精自主胚乳发育及驱动受精后游离核胚乳细胞化的H3K27me3 ChIP-seq与RNA-seq数据集。",
+      "known_portals_accessions": "PMID: 33751094"
+    },
+    {
+      "id": "RICE-CAS1-49",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "辅助·调控/对比",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Cheng X, ..., Liu Q-Q, Chen C",
+      "year": 2025,
+      "title": "Polycomb Repressive Complex 2-mediated H3K27me3 modification epigenetically regulates aleurone differentiation and seed dormancy in rice",
+      "journal": "The Plant Cell",
+      "doi": "10.1093/plcell/koae304",
+      "pmid": "39549266",
+      "organ_tags": [
+        "endosperm",
+        "aleurone",
+        "caryopsis",
+        "seed_dormancy"
+      ],
+      "dev_stages": "发育中颖果/胚乳（糊粉层分化、灌浆储藏物合成与种子休眠建立）",
+      "cultivar": "水稻野生型及 osfie1 突变体",
+      "modalities": [
+        "ChIP-seq (H3K27me3)",
+        "RNA-seq"
+      ],
+      "scale_resolution": "Developing seed H3K27me3 ChIP-seq + transcriptome",
+      "data_summary": "揭示印记基因OsFIE1介导H3K27me3调控水稻胚乳糊粉层多层分化、储藏物质积累及种子成熟休眠的ChIP-seq与RNA-seq图谱。",
+      "known_portals_accessions": "PMID: 39549266"
+    },
+    {
+      "id": "RICE-CAS1-50",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M5_Seed_Endosperm_Embryo",
+      "module_name": "模块五：生殖发育（三）——胚胎发生、胚乳分化、基因组印记与种子萌发",
+      "authors": "Pal AK, ..., Shivaprasad PV",
+      "year": 2024,
+      "title": "OsCLSY3, an endosperm-specific clade-3 CLASSY protein, is required for siren siRNA accumulation and endosperm development in rice",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-024-52239-z",
+      "pmid": "39242590",
+      "organ_tags": [
+        "endosperm",
+        "anther"
+      ],
+      "dev_stages": "发育胚乳与花药（对比营养组织）",
+      "cultivar": "水稻野生型及 osclsy3 敲除/敲降系",
+      "modalities": [
+        "sRNA-seq",
+        "WGBS",
+        "mRNA-seq"
+      ],
+      "scale_resolution": "Endosperm siren siRNAome + whole-genome methylome + transcriptome",
+      "data_summary": "胚乳sRNA-seq、WGBS甲基化组与mRNA-seq联合揭示胚乳特异OsCLSY3控制母本高丰度siren siRNA积累、RdDM甲基化与胚乳发育。",
+      "known_portals_accessions": "PMID: 39242590"
+    },
+    {
+      "id": "RICE-CAS1-51",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "M6_MultiTissue_Reference",
+      "module_name": "模块六：跨组织多时期转录组、表观调控组、翻译组与三维基因组基石图谱",
+      "authors": "Zhang G, Guo G, Hu X, ..., Wang J",
+      "year": 2010,
+      "title": "Function annotation of the rice transcriptome at single-nucleotide resolution by RNA-seq",
+      "journal": "Genome Research",
+      "doi": "10.1101/gr.106120.110",
+      "pmid": "20627892",
+      "organ_tags": [
+        "multi_tissue",
+        "callus",
+        "seedling",
+        "root",
+        "shoot",
+        "panicle",
+        "grain"
+      ],
+      "dev_stages": "全生育期8大发育组织/时期（愈伤组织、苗期根/茎叶、分蘖茎叶、孕穗期穗、开花期穗、乳熟期籽粒等）",
+      "cultivar": "93-11 (籼稻) & Nipponbare (粳稻)",
+      "modalities": [
+        "Deep RNA-seq"
+      ],
+      "scale_resolution": "8 developmental stages/organs across two reference subspecies",
+      "data_summary": "水稻NGS转录组奠基图谱，以单碱基分辨率注释全生育期8大发育阶段转录本结构、UTR与可变剪接事件。",
+      "known_portals_accessions": "PMID: 20627892"
+    },
+    {
+      "id": "RICE-CAS1-52",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M6_MultiTissue_Reference",
+      "module_name": "模块六：跨组织多时期转录组、表观调控组、翻译组与三维基因组基石图谱",
+      "authors": "Zhao L, Xie L, Zhang Q, ..., Li X",
+      "year": 2020,
+      "title": "Integrative analysis of reference epigenomes in 20 rice varieties",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-020-16457-5",
+      "pmid": "32461553",
+      "organ_tags": [
+        "multi_tissue",
+        "leaf",
+        "flag_leaf",
+        "root",
+        "panicle"
+      ],
+      "dev_stages": "幼叶、成熟剑叶、根系、幼穗等多个营养与生殖发育组织",
+      "cultivar": "20个代表性水稻品种（含Nipponbare、93-11、MH63、ZS97等籼粳澳香生态型）",
+      "modalities": [
+        "ChIP-seq (6 histone marks)",
+        "ATAC-seq",
+        "MNase-seq",
+        "BS-seq",
+        "RNA-seq"
+      ],
+      "scale_resolution": "20 varieties × multiple tissues × 6 histone marks (H3K4me3, H3K27ac, H3K9ac, H3K36me3, H3K27me3, H3K9me2) + ATAC + BS + RNA",
+      "data_summary": "20个水稻品种多发育组织参考表观基因组百科全书，整合6种组蛋白修饰ChIP-seq、染色质开放性、DNA甲基化与转录组，注释全套启动子与增强子染色质状态。",
+      "known_portals_accessions": "PMID: 32461553"
+    },
+    {
+      "id": "RICE-CAS1-53",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M6_MultiTissue_Reference",
+      "module_name": "模块六：跨组织多时期转录组、表观调控组、翻译组与三维基因组基石图谱",
+      "authors": "Zhu T, Xia C, Yu R, ...",
+      "year": 2024,
+      "title": "Comprehensive mapping and modelling of the rice regulome landscape unveils the regulatory architecture underlying complex traits",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-024-50787-y",
+      "pmid": "39095348",
+      "organ_tags": [
+        "multi_tissue",
+        "root",
+        "leaf",
+        "sheath",
+        "stem",
+        "panicle",
+        "spikelet",
+        "stamen",
+        "pistil",
+        "endosperm",
+        "seed"
+      ],
+      "dev_stages": "全生育期23种精细解剖组织与连续发育时期",
+      "cultivar": "MH63 (明恢63), ZS97 (珍汕97), Nipponbare (日本晴)",
+      "modalities": [
+        "ATAC-seq",
+        "RNA-seq"
+      ],
+      "scale_resolution": "117,176 open chromatin regions (OCRs) across 23 developmental tissues + matched RNA-seq",
+      "data_summary": "目前组织与发育时期最密集的水稻bulk染色质开放调控组（23种组织ATAC-seq + 配对RNA-seq），系统描绘117,176个开放染色质区发育动态。",
+      "known_portals_accessions": "PMID: 39095348"
+    },
+    {
+      "id": "RICE-CAS1-54",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 3 + Tier 2",
+      "module_code": "M6_MultiTissue_Reference",
+      "module_name": "模块六：跨组织多时期转录组、表观调控组、翻译组与三维基因组基石图谱",
+      "authors": "Zhu X-T, Zhou R, Che J, ..., Gao J, Chen L-L",
+      "year": 2023,
+      "title": "Ribosome profiling reveals the translational landscape and allele-specific translational efficiency in rice",
+      "journal": "Plant Communications",
+      "doi": "10.1016/j.xplc.2022.100457",
+      "pmid": "36199246",
+      "organ_tags": [
+        "leaf",
+        "panicle",
+        "root"
+      ],
+      "dev_stages": "叶片、发育幼穗、根系三大核心营养与生殖器官",
+      "cultivar": "MH63, ZS97 及杂交种汕优63 (SY63)",
+      "modalities": [
+        "Ribo-seq (Ribosome profiling)",
+        "RNA-seq"
+      ],
+      "scale_resolution": "Multi-organ translatome (uORFs, sORFs, lncRNA micropeptides, allele-specific TE) + RNA-seq",
+      "data_summary": "水稻三大器官核糖体印迹测序翻译组Ribo-seq与配对RNA-seq，系统鉴定各发育器官活跃翻译ORF、uORF、非编码微肽及杂交种等位基因特异翻译效率。",
+      "known_portals_accessions": "PMID: 36199246"
+    },
+    {
+      "id": "RICE-CAS1-55",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 3",
+      "module_code": "M6_MultiTissue_Reference",
+      "module_name": "模块六：跨组织多时期转录组、表观调控组、翻译组与三维基因组基石图谱",
+      "authors": "Dong Q, Li N, Li X, ..., Liu B, Gong L",
+      "year": 2017,
+      "title": "Prominent topologically associated domains differentiate global chromatin packing in rice from Arabidopsis (+ 2020 JIPB multi-tissue Hi-C)",
+      "journal": "Nature Plants / Journal of Integrative Plant Biology",
+      "doi": "10.1038/nplants.2017.108; 10.1111/jipb.12809",
+      "pmid": "28848243; 30920762",
+      "organ_tags": [
+        "multi_tissue",
+        "leaf",
+        "seedling",
+        "endosperm"
+      ],
+      "dev_stages": "幼苗叶片、发育胚乳等多组织对比",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "Hi-C",
+        "RNA-seq",
+        "BS-seq"
+      ],
+      "scale_resolution": "Multi-tissue genome-wide Hi-C 3D chromatin contact maps & TADs",
+      "data_summary": "水稻多发育组织全基因组三维染色质构象捕获Hi-C图谱，解析A/B区室与拓扑关联结构域（TAD）在叶片与胚乳等发育组织间的稳态与局部重排。",
+      "known_portals_accessions": "PMID: 28848243, 30920762"
+    },
+    {
+      "id": "RICE-CAS1-56",
+      "is_cas_tier1_2025": true,
+      "cas_status": "中科院大类1区 (2025升级版)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 3",
+      "module_code": "M6_MultiTissue_Reference",
+      "module_name": "模块六：跨组织多时期转录组、表观调控组、翻译组与三维基因组基石图谱",
+      "authors": "Zhao L, Wang S, Cao Z, ..., Li G, Li X",
+      "year": 2019,
+      "title": "Chromatin loops associated with active genes and heterochromatin shape rice genome architecture for transcriptional regulation",
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-019-11535-9",
+      "pmid": "31409785",
+      "organ_tags": [
+        "seedling",
+        "shoot"
+      ],
+      "dev_stages": "苗期组织（结合品种间三维染色质互作变异）",
+      "cultivar": "MH63 (明恢63) & ZS97 (珍汕97)",
+      "modalities": [
+        "Long-read ChIA-PET (RNAPII, H3K4me3, H3K9me2)",
+        "ChIP-seq",
+        "BS-seq",
+        "RNA-seq"
+      ],
+      "scale_resolution": "Gene/promoter-resolution 3D chromatin loops covering ~82% of rice genome",
+      "data_summary": "长读长ChIA-PET（RNAPII、H3K4me3活跃启动子环及H3K9me2异染色质环）结合表观与转录组，绘制单基因分辨率水稻三维转录调控网络。",
+      "known_portals_accessions": "PMID: 31409785"
+    },
+    {
+      "id": "RICE-SUPP-01",
+      "is_cas_tier1_2025": false,
+      "cas_status": "补充备忘：原1区Top → 2025版调为大类2区Top",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "SUPP_Memo",
+      "module_name": "附录备忘：2区/分区调整/经典芯片高相关发育参考资源",
+      "authors": "Feng D, Liang Z, Wang X, ..., Gu X",
+      "year": 2022,
+      "title": "Chromatin accessibility illuminates single-cell regulatory dynamics of rice root tips",
+      "journal": "BMC Biology",
+      "doi": "10.1186/s12915-022-01473-2",
+      "pmid": "36494694",
+      "organ_tags": [
+        "root",
+        "root_tip"
+      ],
+      "dev_stages": "6–7日龄幼苗主根根尖",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "10x scATAC-seq"
+      ],
+      "scale_resolution": "46,758 root tip nuclei scATAC-seq",
+      "data_summary": "水稻根尖46,758个细胞核10x scATAC-seq单细胞染色质可及性图谱（发表当年为中科院1区Top，2025版BMC Biology调为2区Top）。",
+      "known_portals_accessions": "PMID: 36494694"
+    },
+    {
+      "id": "RICE-SUPP-02",
+      "is_cas_tier1_2025": false,
+      "cas_status": "补充备忘：中科院大类2区",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "SUPP_Memo",
+      "module_name": "附录备忘：2区/分区调整/经典芯片高相关发育参考资源",
+      "authors": "Zhou S, Deng Y, He H",
+      "year": 2023,
+      "title": "Single-nucleus RNA sequencing profiles transcriptional landscape in early developing rice caryopses",
+      "journal": "Frontiers in Plant Science",
+      "doi": "10.3389/fpls.2023.1176708",
+      "pmid": "37304714",
+      "organ_tags": [
+        "caryopsis",
+        "endosperm",
+        "embryo",
+        "pericarp"
+      ],
+      "dev_stages": "授粉后 5 DAP 早期发育颖果",
+      "cultivar": "Nipponbare, 93-11 及杂交 F1 颖果",
+      "modalities": [
+        "10x snRNA-seq"
+      ],
+      "scale_resolution": ">3,000 nuclei with F1 parent-of-origin allele-specific expression",
+      "data_summary": "日本晴、93-11及其F1杂交种5 DAP早期颖果snRNA-seq，解析早期胚、胚乳亚群及单细胞水平印记等位偏向。",
+      "known_portals_accessions": "PMCID: PMC10242081"
+    },
+    {
+      "id": "RICE-SUPP-03",
+      "is_cas_tier1_2025": false,
+      "cas_status": "补充备忘：中科院2区/3区",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1 + Tier 2",
+      "module_code": "SUPP_Memo",
+      "module_name": "附录备忘：2区/分区调整/经典芯片高相关发育参考资源",
+      "authors": "Traversa M, ..., Kater MM",
+      "year": 2024,
+      "title": "Single-nucleus and bulk RNA sequencing of the rice shoot apical meristem during floral transition",
+      "journal": "Plant Reproduction",
+      "doi": "",
+      "pmid": "39609296",
+      "organ_tags": [
+        "SAM",
+        "floral_transition",
+        "meristem"
+      ],
+      "dev_stages": "成花转变期茎端分生组织（SAM）",
+      "cultivar": "水稻野生型",
+      "modalities": [
+        "snRNA-seq",
+        "bulk RNA-seq"
+      ],
+      "scale_resolution": "Floral-transition SAM single-nucleus + bulk transcriptomes",
+      "data_summary": "水稻成花转变期茎端分生组织SAM的snRNA-seq与bulk RNA-seq联合数据集。",
+      "known_portals_accessions": "PMID: 39609296"
+    },
+    {
+      "id": "RICE-SUPP-04",
+      "is_cas_tier1_2025": false,
+      "cas_status": "补充备忘：中科院生物学2区",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "SUPP_Memo",
+      "module_name": "附录备忘：2区/分区调整/经典芯片高相关发育参考资源",
+      "authors": "Okamoto T / Uchiumi T group",
+      "year": 2025,
+      "title": "Single-cell transcriptomic dynamics during karyogamy and early zygotic development in in vitro fertilized rice zygotes",
+      "journal": "Development",
+      "doi": "",
+      "pmid": "39777484",
+      "organ_tags": [
+        "zygote",
+        "karyogamy"
+      ],
+      "dev_stages": "体外电融合受精卵受精后 15 min 至 6 h 精卵核融合（karyogamy）超早期时间序列",
+      "cultivar": "Nipponbare (日本晴)",
+      "modalities": [
+        "Unicellular scRNA-seq"
+      ],
+      "scale_resolution": "15 min – 6 h post-gamete-fusion single zygote time-series",
+      "data_summary": "补齐受精后2.5 HAP之前的超早期（15 min–6 h）水稻精卵质膜融合与核融合阶段单细胞转录组动态。",
+      "known_portals_accessions": "PMID: 39777484"
+    },
+    {
+      "id": "RICE-SUPP-05",
+      "is_cas_tier1_2025": false,
+      "cas_status": "补充备忘：中科院大类2区",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 1",
+      "module_code": "SUPP_Memo",
+      "module_name": "附录备忘：2区/分区调整/经典芯片高相关发育参考资源",
+      "authors": "Lyu et al.",
+      "year": 2026,
+      "title": "A single-cell transcriptome atlas reveals the transcriptionally earliest state in rice callus",
+      "journal": "BMC Plant Biology",
+      "doi": "",
+      "pmid": "41882557",
+      "organ_tags": [
+        "callus",
+        "scutellum",
+        "regeneration"
+      ],
+      "dev_stages": "成熟胚盾片诱导愈伤组织早期多能性获得阶段",
+      "cultivar": "水稻野生型愈伤组织",
+      "modalities": [
+        "scRNA-seq"
+      ],
+      "scale_resolution": "Single-cell atlas of scutellum-derived rice callus",
+      "data_summary": "水稻盾片诱导愈伤组织单细胞转录组图谱，鉴定体细胞脱分化与多能性最早期的细胞亚群状态。",
+      "known_portals_accessions": "PMID: 41882557"
+    },
+    {
+      "id": "RICE-SUPP-06",
+      "is_cas_tier1_2025": false,
+      "cas_status": "补充备忘：中科院2区/3区",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Tier 2",
+      "module_code": "SUPP_Memo",
+      "module_name": "附录备忘：2区/分区调整/经典芯片高相关发育参考资源",
+      "authors": "Ishimaru T et al. (2022 Plant Mol Biol) & Yan et al. (2026 BMC Plant Biol)",
+      "year": 2022,
+      "title": "Laser microdissection transcriptome data derived GRNs of developing rice endosperm (7 & 12 DAF) / early panicle LCM-RNA-seq",
+      "journal": "Plant Molecular Biology / BMC Plant Biology",
+      "doi": "10.1007/s11103-021-01225-w",
+      "pmid": "35098404; 42260361",
+      "organ_tags": [
+        "endosperm",
+        "aleurone",
+        "panicle"
+      ],
+      "dev_stages": "7与12 DAF胚乳四分区（背侧糊粉层、中心/背侧/侧部淀粉胚乳）及早期幼穗分生组织",
+      "cultivar": "日本晴等",
+      "modalities": [
+        "LCM-transcriptome / LCM-RNA-seq"
+      ],
+      "scale_resolution": "4 endosperm subregions × 2 stages LCM + panicle meristem LCM",
+      "data_summary": "激光显微切割描绘灌浆期胚乳四个空间亚区淀粉合成波与PCD模块，以及早期穗分生组织LCM转录组。",
+      "known_portals_accessions": "PMID: 35098404, 42260361"
+    },
+    {
+      "id": "RICE-SUPP-07",
+      "is_cas_tier1_2025": false,
+      "cas_status": "补充备忘：中科院大类2区",
+      "role_tag": "核心+辅助",
+      "tech_tier": "Tier 2 + Tier 3",
+      "module_code": "SUPP_Memo",
+      "module_name": "附录备忘：2区/分区调整/经典芯片高相关发育参考资源",
+      "authors": "Luo M et al. (2011 PLOS Genetics) & Zhang F et al. (2019 PLOS Genetics)",
+      "year": 2019,
+      "title": "Rice endosperm imprinting RNA-seq pioneer / OsFIP m6A methyltransferase sporogenesis m6A-seq",
+      "journal": "PLOS Genetics",
+      "doi": "10.1371/journal.pgen.1002125; 10.1371/journal.pgen.1008120",
+      "pmid": "21731498; 31116735",
+      "organ_tags": [
+        "endosperm",
+        "panicle",
+        "anther",
+        "meiocyte"
+      ],
+      "dev_stages": "早期发育胚乳（印记）与小孢子发生期幼穗/花药（m6A）",
+      "cultivar": "Nipponbare / ZH11 等",
+      "modalities": [
+        "RNA-seq",
+        "m6A-seq"
+      ],
+      "scale_resolution": "Reciprocal endosperm RNA-seq & early sporogenesis panicle m6A-seq",
+      "data_summary": "水稻胚乳印记基因RNA-seq早期代表作，以及首个水稻生殖期小孢子发生m6A甲基转移酶OsFIP幼穗m6A-seq图谱。",
+      "known_portals_accessions": "PMID: 21731498, 31116735"
+    },
+    {
+      "id": "RICE-SUPP-08",
+      "is_cas_tier1_2025": false,
+      "cas_status": "补充备忘：1区顶刊但属前NGS时代基因芯片 (Microarray)",
+      "role_tag": "核心·WT图谱",
+      "tech_tier": "Pre-NGS Microarray",
+      "module_code": "SUPP_Memo",
+      "module_name": "附录备忘：2区/分区调整/经典芯片高相关发育参考资源",
+      "authors": "Jiao Y et al. (2009 Nat Genet); Wang L et al. (2010 Mol Plant); Xue L-J et al. (2012 Mol Plant); Sato Y et al. (2013 RiceXPro)",
+      "year": 2010,
+      "title": "40-cell-type LCM atlas / MH63 & ZS97 39-tissue lifecycle atlas / Developing seed compartments / RiceXPro field atlas",
+      "journal": "Nature Genetics / Molecular Plant / Nucleic Acids Research",
+      "doi": "10.1038/ng.282; 10.1093/mp/ssq001; 10.1093/mp/sss083",
+      "pmid": "19122662; 20003165",
+      "organ_tags": [
+        "lifecycle",
+        "pan-organ",
+        "seedling",
+        "seed",
+        "endosperm",
+        "embryo"
+      ],
+      "dev_stages": "幼苗40种LCM细胞类型、MH63/ZS97全生育期39组织、胚与胚乳多时期及大田全生育期",
+      "cultivar": "Nipponbare, MH63, ZS97",
+      "modalities": [
+        "Microarray (Affymetrix / Agilent)"
+      ],
+      "scale_resolution": "40 LCM cell types & 39 lifecycle tissues (hybridization microarray)",
+      "data_summary": "高通量测序普及前发表于中科院1区顶刊的四大水稻经典发育表达谱（平台为基因芯片而非-seq，供历史对照与交叉验证）。",
+      "known_portals_accessions": "GEO: GSE13988, GSE19024; RiceXPro (https://ricexpro.dna.affrc.go.jp/)"
+    }
+  ]
+}
